@@ -453,3 +453,14 @@ PRs are welcome. Key areas include:
 - Risk annotations, terminology consistency, and content denoising
 
 Contributions should ideally be verifiable, auditable, and helpful for Agents to reason and execute more robustly in real tasks.
+
+
+## Contributing
+1. Fork the repository
+2. Create feature branch: `git checkout -b feature/xxx`
+3. Commit your changes
+4. Open a Pull Request
+## Support
+Open an issue for bug reports or feature requests.
+## License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg) © SiennaElenve
